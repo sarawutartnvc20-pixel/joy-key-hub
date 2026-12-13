@@ -1,0 +1,12 @@
+﻿{
+  "enabled": true,
+  "id": "news-2026-12-14-01",
+  "allow_dismiss": true,
+  "images": [
+    "https://raw.githubusercontent.com/sarawutartnvc20-pixel/joy-key-hub/main/announcements/slide-1.jpg",
+    "https://raw.githubusercontent.com/sarawutartnvc20-pixel/joy-key-hub/main/announcements/slide-2.jpg",
+    "https://raw.githubusercontent.com/sarawutartnvc20-pixel/joy-key-hub/main/announcements/slide-3.jpg",
+    "https://raw.githubusercontent.com/sarawutartnvc20-pixel/joy-key-hub/main/announcements/slide-4.jpg",
+    "https://raw.githubusercontent.com/sarawutartnvc20-pixel/joy-key-hub/main/announcements/slide-5.jpg"
+  ]
+}
