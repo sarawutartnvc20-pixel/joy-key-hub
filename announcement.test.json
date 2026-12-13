@@ -1,0 +1,12 @@
+﻿{
+  "enabled": true,
+  "id": "news-2026-12-14-01",
+  "allow_dismiss": true,
+  "images": [
+    "announcements/slide-1.jpg",
+    "announcements/slide-2.jpg",
+    "announcements/slide-3.jpg",
+    "announcements/slide-4.jpg",
+    "announcements/slide-5.jpg"
+  ]
+}
